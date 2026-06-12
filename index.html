@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>새 프로젝트</title>
+  <link rel="stylesheet" as="style" crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root {
+      --bg: #fafafa;
+      --ink: #1a1a1a;
+      --line: #e0e0e0;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Pretendard Variable", Pretendard, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+    main {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 16px;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    h1 {
+      grid-column: 1 / -1;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.2;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    p { grid-column: 1 / -1; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>새 프로젝트</h1>
+    <p>h2j603/project-starter 템플릿 — 이 파일을 실제 내용으로 교체할 것.</p>
+  </main>
+</body>
+</html>
